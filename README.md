@@ -1,2 +1,3 @@
-# auto-social-platform-mv5y
-Automated issue comment bot repository
+# Auto Social Platform Mv5Y
+
+Automated issue comment bot repository.
